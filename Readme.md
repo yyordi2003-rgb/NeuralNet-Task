@@ -1,4 +1,4 @@
-```markdown
+
 # Fake News Detection using Neural Networks
 
 ## Project Overview
@@ -29,4 +29,4 @@ I designed a Sequential Neural Network with the following structure:
 ## Results
 - **Training Accuracy:** 99%  
 - **Validation Accuracy:** 77%  
-```
+
