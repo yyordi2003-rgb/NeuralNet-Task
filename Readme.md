@@ -30,3 +30,5 @@ I designed a Sequential Neural Network with the following structure:
 - **Training Accuracy:** 99%  
 - **Validation Accuracy:** 77%  
 
+
+Author: Yordanos Teshome
